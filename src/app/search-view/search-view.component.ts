@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 import {TvShowTableComponent} from '../tv-show-table/tv-show-table.component';
 
@@ -6,6 +6,7 @@ import {TvShowTableComponent} from '../tv-show-table/tv-show-table.component';
     selector: 'app-search-view',
     imports: [TvShowTableComponent],
     templateUrl: './search-view.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ['./search-view.component.css']
 })
 export class SearchViewComponent {
