@@ -1,5 +1,5 @@
 import { BrowserModule, bootstrapApplication } from '@angular/platform-browser';
-import { provideHttpClient } from '@angular/common/http';
+import { provideHttpClient, withXhr } from '@angular/common/http';
 import { AppRoutingModule } from './app/app-routing.module';
 import { AppComponent } from './app/app.component';
 import { importProvidersFrom, provideZoneChangeDetection } from '@angular/core';
@@ -8,7 +8,7 @@ import { importProvidersFrom, provideZoneChangeDetection } from '@angular/core';
 bootstrapApplication(AppComponent, {
   providers: [
     provideZoneChangeDetection(),
-    provideHttpClient(),
+    provideHttpClient(withXhr()),
     importProvidersFrom(BrowserModule, AppRoutingModule)
   ]
 })
