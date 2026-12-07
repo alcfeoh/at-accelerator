@@ -2,7 +2,7 @@
 
 Starter for the [Angular Accelerator](https://courses.angulartraining.com/course/angular-accelerator-program) TV Show Tracker exercises.
 
-This project uses **Angular 21.1** and **TypeScript 5.9**. Unit tests run with **Karma**.
+This project uses **Angular 22.3** and **TypeScript 6.0**. Unit tests run with **Vitest**.
 
 ## Development server
 
@@ -25,7 +25,7 @@ ng build
 ng test
 ```
 
-Runs unit tests with Karma.
+Runs unit tests with Vitest.
 
 ## Further help
 
